@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tugas Pengulangan Angka</title>
+</head>
+<body>
+
+    <h2>Form Pengulangan Angka</h2>
+
+    <label>Masukkan Angka:</label><br>
+    <input type="number" id="angka">
+    <button onclick="proses()">Proses</button>
+
+    <p id="hasil"></p>
+
+    <script>
+        function proses() {
+            let n = document.getElementById("angka").value;
+            let output = "";
+
+            for (let i = 1; i <= n; i++) {
+                if (i % 15 === 0) {
+                    output += "WEB<br>";
+                } else if (i % 3 === 0) {
+                    output += "TI<br>";
+                } else if (i % 5 === 0) {
+                    output += "Unindra<br>";
+                } else {
+                    output += i + "<br>";
+                }
+            }
+
+            document.getElementById("hasil").innerHTML = output;
+        }
+    </script>
+
+</body>
+</html>
